@@ -13,8 +13,7 @@ The files will be temporarily stored to the path you specify. Afther the step is
 - Export Settings Options: All the settings that you can export and include in the solution.
 
 ## Preview
-
-
+![Import Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/exportsolution/settings.png)
 
 # Import Dynamics 365 Solutions
 This task will import a solution file into a Dynamics 365 environment. You can stage a solution for upgrade (if it's a managed solution) and even immediately apply the solution upgrade.
@@ -38,3 +37,4 @@ This task activates the SLA's. You can set options if it should enable all SLA's
 Please note that the lists should be specified as follows: "your sla name";"another sla name";"some other sla name". With 'quotes' and ';'. This doesn't apply to the "Default SLA Name" field, since the default SLA can only be one.
 
 ## Preview
+![Import Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/activatesla/settings.png)
