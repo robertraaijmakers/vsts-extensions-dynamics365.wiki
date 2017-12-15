@@ -30,6 +30,7 @@ This task will import a solution file into a Dynamics 365 environment. You can s
 - Store import log: If true, give the location and the import log will be saved there. Please note that you need to upload it to another location if you want to keep it for later and view the details.
 
 ## Preview
+![Import Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/importsolution/settings.png)
 
 # Activate SLA's
 This task activates the SLA's. You can set options if it should enable all SLA's (with the exception of some, given by name). Or to import no SLA's except the ones specified by name.
