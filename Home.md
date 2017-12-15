@@ -9,5 +9,7 @@ The toolbox contains actions for the following
 Read the [Getting Started](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/wiki/Getting-Started) guide to get started!
 
 **Version History**
+
 _0.1.48_
+
 Initial release with the basic build and deploy steps: Export, Import & set SLA.
