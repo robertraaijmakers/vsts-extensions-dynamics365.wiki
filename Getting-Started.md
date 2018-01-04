@@ -13,7 +13,7 @@ The files will be temporarily stored to the path you specify. Afther the step is
 - Export Settings Options: All the settings that you can export and include in the solution.
 
 ## Preview
-![Import Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/exportsolution/Settings.png)
+![Export Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/exportsolution/Settings.png)
 
 # Import Dynamics 365 Solutions
 This task will import a solution file into a Dynamics 365 environment. You can stage a solution for upgrade (if it's a managed solution) and even immediately apply the solution upgrade.
@@ -37,4 +37,17 @@ This task activates the SLA's. You can set options if it should enable all SLA's
 Please note that the lists should be specified as follows: "your sla name";"another sla name";"some other sla name". With 'quotes' and ';'. This doesn't apply to the "Default SLA Name" field, since the default SLA can only be one.
 
 ## Preview
-![Import Solution - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/activatesla/settings.png)
+![Activate SLA - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/activatesla/settings.png)
+
+# Activate Duplicate Detection Rules
+This task publishes the given duplicate detection rules. You can set options to specify which duplicate detection rules you want to activate. Sometimes it might be easier to execute this task multiple times if you have to manage a lot of duplicate detection rules.
+
+## Settings
+- Dynamics 365 Connection: The connection where the solution should be imported.
+- Apply to all Duplicate Detection Rules: Whether it should publish all duplicate detection rules.
+- Filter Base Entity: Selects (whether or not above is true) only the duplicate detection rules that have this entity name as base entity. You can also provide a list (e.g. "contact";"account").
+- Exclude Duplicate Detection Rules: Visible only when 'apply to all' is true. A list of duplicate detection rules can be provided that should be excluded from publishing. When a filter is set in the base entity field you only have to provide duplicate detection rule names from rules with the given base entity.
+- Include Duplicate Detection Rules: Visible only when 'apply to all' is false. A list of duplicate detection rules can be provided that should be published. Please note that when a filter of base entity is provided it will only activate duplicate detection rules with the provided name for the entered base entity.
+
+## Preview
+![Publish duplicate detection rules - Settings](https://github.com/robertraaijmakers/vsts-extensions-dynamics365/blob/master/images/setduplicatedetectionrulestatus/settings.png)
